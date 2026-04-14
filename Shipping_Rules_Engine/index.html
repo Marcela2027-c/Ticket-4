@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine</title>
+    <link rel="stylesheet" href="css/index.css">
+        <style>
+                body {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(img/Multimedia\ \(3\).jpg);
+                    background-size: cover;
+                    background-position: center center;
+                    z-index: -1;
+                    background-attachment: fixed;
+                }
+            </style>
+</head>
+<body>
+    <form>
+        <h1>Shipping Rules Engine</h1>
+        <label for="weight_content">Enter the weight</label>
+        <input id="weight_content"  type="number" placeholder="kg">
+ 
+        <label for="isInternational">Is international?</label>
+        <select name="isInternational" id="isInternational">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+
+        <label for="isUrgent">Is urgent?</label>
+        <select name="isUrgent" id="isUrgent">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+        
+ 
+        <button type="button" onclick="ShippingType()">Calculate</button>
+ 
+        <p id="ShippingType"></p>
+    </form>
+    <script src="js/Ticket_4.js"></script>
+</body>
+</html>
